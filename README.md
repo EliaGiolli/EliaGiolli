@@ -26,9 +26,9 @@ I believe in writing clean, scalable code, continuously improving my skills and 
 ### State Management & Libraries
 
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-3E67B1?style=for-the-badge&logo=ngrx&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-![Zod](https://img.shields.io/badge/NgRx-3E67B1?style=for-the-badge&logo=ngrx&logoColor=purple)
 
 ### Back-End & APIs
 
